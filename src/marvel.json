@@ -1,0 +1,1031 @@
+{
+  "teams": [
+    {
+      "id": "1",
+      "name": "Vengadores",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Symbol_from_Marvel%27s_The_Avengers_logo.svg",
+      "base": "Torre de los Vengadores, Nueva York",
+      "leader": "Capitán América",
+      "color": "#dc2626",
+      "description": "Los héroes más poderosos de la Tierra, reunidos por S.H.I.E.L.D. para enfrentar las amenazas que nadie más puede detener."
+    },
+    {
+      "id": "2",
+      "name": "X-Men",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Logo_X-Men_films.svg",
+      "base": "Mansión X, Westchester",
+      "leader": "Profesor X",
+      "color": "#eab308",
+      "description": "Mutantes entrenados por Charles Xavier que protegen a un mundo que les teme y los odia."
+    },
+    {
+      "id": "3",
+      "name": "Guardianes de la Galaxia",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/0/07/Guardians_of_the_Galaxy_Logo_Black.svg",
+      "base": "La nave Milano",
+      "leader": "Star-Lord",
+      "color": "#2563eb",
+      "description": "Un grupo de inadaptados del espacio que terminó salvando la galaxia más de una vez."
+    },
+    {
+      "id": "4",
+      "name": "Spider-Man (Trilogía de Sam Raimi)",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Spider-Man_3-Logo.svg",
+      "base": "Queens, Nueva York",
+      "leader": "Spider-Man",
+      "color": "#16a34a",
+      "description": "Los personajes de la trilogía clásica de Spider-Man (2002-2007) protagonizada por Tobey Maguire."
+    },
+    {
+      "id": "5",
+      "name": "Thunderbolts*",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Thunderbolts%2A_Logo.png",
+      "base": "Torre Watchtower, Nueva York",
+      "leader": "Yelena Belova",
+      "color": "#f97316",
+      "description": "Antihéroes y exagentes reunidos por Valentina Allegra de Fontaine. Al final de su película el mundo los presenta como los Nuevos Vengadores."
+    },
+    {
+      "id": "6",
+      "name": "Los 4 Fantásticos",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Fantastic_Four_First_Steps_-_Logo.png",
+      "base": "Edificio Baxter, Nueva York (Tierra-828)",
+      "leader": "Mr. Fantástico",
+      "color": "#0ea5e9",
+      "description": "La Primera Familia de Marvel. Cuatro astronautas que ganaron poderes en un viaje al espacio y llegan al universo principal rumbo a Doomsday."
+    }
+  ],
+  "heroes": [
+    {
+      "id": "1",
+      "teamId": "1",
+      "name": "Iron Man",
+      "image": "/personajes/1.webp",
+      "realName": "Tony Stark",
+      "actor": "Robert Downey Jr.",
+      "description": "Genio, multimillonario y filántropo que construyó una armadura para escapar de una cueva. Se sacrificó con el chasquido en Endgame para salvar el universo.",
+      "powers": [
+        "Armadura de alta tecnología",
+        "Intelecto de genio",
+        "Vuelo",
+        "Rayos repulsores"
+      ],
+      "movies": [
+        "Iron Man (2008)",
+        "Iron Man 2 (2010)",
+        "Los Vengadores (2012)",
+        "Iron Man 3 (2013)",
+        "Avengers: Infinity War (2018)",
+        "Avengers: Endgame (2019)"
+      ]
+    },
+    {
+      "id": "2",
+      "teamId": "1",
+      "name": "Capitán América",
+      "image": "/personajes/2.webp",
+      "realName": "Steve Rogers",
+      "actor": "Chris Evans",
+      "description": "Soldado de la Segunda Guerra Mundial mejorado con el suero del súper soldado. Al final de Endgame le entregó el escudo a Sam Wilson.",
+      "powers": [
+        "Fuerza mejorada",
+        "Escudo de vibranium",
+        "Estrategia militar",
+        "Resistencia"
+      ],
+      "movies": [
+        "Capitán América: El primer vengador (2011)",
+        "Capitán América: El soldado del invierno (2014)",
+        "Capitán América: Civil War (2016)",
+        "Avengers: Endgame (2019)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "3",
+      "teamId": "1",
+      "name": "Thor",
+      "image": "/personajes/3.webp",
+      "realName": "Thor Odinson",
+      "actor": "Chris Hemsworth",
+      "description": "El dios asgardiano del trueno, heredero al trono de Asgard y uno de los Vengadores más fuertes.",
+      "powers": [
+        "Control del rayo",
+        "Mjolnir",
+        "Stormbreaker",
+        "Superfuerza"
+      ],
+      "movies": [
+        "Thor (2011)",
+        "Thor: Ragnarok (2017)",
+        "Avengers: Endgame (2019)",
+        "Thor: Amor y trueno (2022)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "4",
+      "teamId": "1",
+      "name": "Hulk",
+      "image": "/personajes/4.webp",
+      "realName": "Bruce Banner",
+      "actor": "Mark Ruffalo",
+      "description": "Científico expuesto a rayos gamma que se transforma en un gigante verde. Hoy convive con Hulk como \"Profesor Hulk\".",
+      "powers": [
+        "Superfuerza ilimitada",
+        "Regeneración",
+        "Resistencia",
+        "Intelecto científico"
+      ],
+      "movies": [
+        "Los Vengadores (2012)",
+        "Thor: Ragnarok (2017)",
+        "Avengers: Endgame (2019)",
+        "She-Hulk (2022, serie)"
+      ]
+    },
+    {
+      "id": "5",
+      "teamId": "1",
+      "name": "Viuda Negra",
+      "image": "/personajes/5.webp",
+      "realName": "Natasha Romanoff",
+      "actor": "Scarlett Johansson",
+      "description": "Espía rusa entrenada en la Habitación Roja. Dio su vida en Vormir por la Gema del Alma y dejó a su hermana Yelena como heredera.",
+      "powers": [
+        "Combate cuerpo a cuerpo",
+        "Espionaje",
+        "Armas de muñeca",
+        "Acrobacia"
+      ],
+      "movies": [
+        "Iron Man 2 (2010)",
+        "Los Vengadores (2012)",
+        "Avengers: Endgame (2019)",
+        "Black Widow (2021)"
+      ]
+    },
+    {
+      "id": "6",
+      "teamId": "1",
+      "name": "Ojo de Halcón",
+      "image": "/personajes/6.webp",
+      "realName": "Clint Barton",
+      "actor": "Jeremy Renner",
+      "description": "El mejor arquero del mundo, agente de S.H.I.E.L.D. y uno de los Vengadores originales.",
+      "powers": [
+        "Puntería perfecta",
+        "Flechas especiales",
+        "Combate",
+        "Estrategia"
+      ],
+      "movies": [
+        "Los Vengadores (2012)",
+        "Avengers: Endgame (2019)",
+        "Hawkeye (2021, serie)"
+      ]
+    },
+    {
+      "id": "7",
+      "teamId": "2",
+      "name": "Wolverine",
+      "image": "/personajes/7.webp",
+      "realName": "Logan",
+      "actor": "Hugh Jackman",
+      "description": "Mutante con garras de adamantium y factor de curación. Tras Logan, una variante volvió junto a Deadpool para salvar el multiverso.",
+      "powers": [
+        "Factor de curación",
+        "Garras de adamantium",
+        "Sentidos agudos",
+        "Longevidad"
+      ],
+      "movies": [
+        "X-Men (2000)",
+        "X-Men Orígenes: Wolverine (2009)",
+        "Logan (2017)",
+        "Deadpool & Wolverine (2024)"
+      ]
+    },
+    {
+      "id": "8",
+      "teamId": "2",
+      "name": "Profesor X",
+      "image": "/personajes/8.webp",
+      "realName": "Charles Xavier",
+      "actor": "Patrick Stewart / James McAvoy",
+      "description": "El telépata más poderoso del mundo y fundador de la escuela para jóvenes talentosos.",
+      "powers": [
+        "Telepatía",
+        "Control mental",
+        "Cerebro",
+        "Liderazgo"
+      ],
+      "movies": [
+        "X-Men (2000)",
+        "X-Men: Días del futuro pasado (2014)",
+        "Logan (2017)",
+        "Doctor Strange en el multiverso de la locura (2022)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "9",
+      "teamId": "2",
+      "name": "Magneto",
+      "image": "/personajes/9.webp",
+      "realName": "Erik Lehnsherr",
+      "actor": "Ian McKellen / Michael Fassbender",
+      "description": "Amigo y rival de Charles Xavier. Cree que los mutantes deben gobernar en lugar de esconderse.",
+      "powers": [
+        "Control del magnetismo",
+        "Vuelo",
+        "Campos de fuerza",
+        "Casco anti telepatía"
+      ],
+      "movies": [
+        "X-Men (2000)",
+        "X-Men: Primera generación (2011)",
+        "X-Men: Días del futuro pasado (2014)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "10",
+      "teamId": "2",
+      "name": "Tormenta",
+      "image": "/personajes/10.webp",
+      "realName": "Ororo Munroe",
+      "actor": "Halle Berry",
+      "description": "Mutante capaz de controlar el clima, una de las líderes más sabias de los X-Men.",
+      "powers": [
+        "Control del clima",
+        "Rayos",
+        "Vuelo",
+        "Liderazgo"
+      ],
+      "movies": [
+        "X-Men (2000)",
+        "X2 (2003)",
+        "X-Men: Días del futuro pasado (2014)"
+      ]
+    },
+    {
+      "id": "11",
+      "teamId": "2",
+      "name": "Jean Grey",
+      "image": "/personajes/11.webp",
+      "realName": "Jean Grey",
+      "actor": "Famke Janssen",
+      "description": "Telépata y telequinética cuyo poder oculto, la Fuerza Fénix, puede destruirlo todo.",
+      "powers": [
+        "Telequinesis",
+        "Telepatía",
+        "Fuerza Fénix"
+      ],
+      "movies": [
+        "X-Men (2000)",
+        "X2 (2003)",
+        "X-Men: La batalla final (2006)"
+      ]
+    },
+    {
+      "id": "12",
+      "teamId": "3",
+      "name": "Star-Lord",
+      "image": "/personajes/12.webp",
+      "realName": "Peter Quill",
+      "actor": "Chris Pratt",
+      "description": "Humano criado por piratas espaciales, fan de la música de los 80 y líder (más o menos) de los Guardianes.",
+      "powers": [
+        "Pistolas de elementos",
+        "Botas propulsoras",
+        "Piloto experto",
+        "Mitad celestial"
+      ],
+      "movies": [
+        "Guardianes de la Galaxia (2014)",
+        "Avengers: Endgame (2019)",
+        "Guardianes de la Galaxia Vol. 3 (2023)"
+      ]
+    },
+    {
+      "id": "13",
+      "teamId": "3",
+      "name": "Gamora",
+      "image": "/personajes/13.webp",
+      "realName": "Gamora",
+      "actor": "Zoe Saldaña",
+      "description": "Hija adoptiva de Thanos y la mujer más peligrosa de la galaxia, que decidió luchar contra su padre.",
+      "powers": [
+        "Combate experto",
+        "Espada Godslayer",
+        "Agilidad",
+        "Resistencia"
+      ],
+      "movies": [
+        "Guardianes de la Galaxia (2014)",
+        "Avengers: Infinity War (2018)",
+        "Guardianes de la Galaxia Vol. 3 (2023)"
+      ]
+    },
+    {
+      "id": "14",
+      "teamId": "3",
+      "name": "Rocket",
+      "image": "/personajes/14.webp",
+      "realName": "Rocket",
+      "actor": "Bradley Cooper (voz)",
+      "description": "Mapache modificado genéticamente, experto en armas y en escaparse de cualquier prisión.",
+      "powers": [
+        "Ingeniería",
+        "Armas pesadas",
+        "Piloto",
+        "Estrategia"
+      ],
+      "movies": [
+        "Guardianes de la Galaxia (2014)",
+        "Avengers: Endgame (2019)",
+        "Guardianes de la Galaxia Vol. 3 (2023)"
+      ]
+    },
+    {
+      "id": "15",
+      "teamId": "3",
+      "name": "Groot",
+      "image": "/personajes/15.webp",
+      "realName": "Groot",
+      "actor": "Vin Diesel (voz)",
+      "description": "Árbol humanoide que solo dice \"Yo soy Groot\", pero es el miembro más noble del equipo.",
+      "powers": [
+        "Regeneración",
+        "Crecimiento",
+        "Superfuerza",
+        "Control de ramas"
+      ],
+      "movies": [
+        "Guardianes de la Galaxia (2014)",
+        "Guardianes de la Galaxia Vol. 2 (2017)",
+        "Avengers: Infinity War (2018)"
+      ]
+    },
+    {
+      "id": "16",
+      "teamId": "3",
+      "name": "Drax",
+      "image": "/personajes/16.webp",
+      "realName": "Drax el Destructor",
+      "actor": "Dave Bautista",
+      "description": "Guerrero que busca vengar a su familia y que se toma todo de forma literal.",
+      "powers": [
+        "Superfuerza",
+        "Resistencia",
+        "Combate con cuchillos"
+      ],
+      "movies": [
+        "Guardianes de la Galaxia (2014)",
+        "Avengers: Infinity War (2018)",
+        "Guardianes de la Galaxia Vol. 3 (2023)"
+      ]
+    },
+    {
+      "id": "17",
+      "teamId": "4",
+      "name": "Spider-Man",
+      "image": "/personajes/17.webp",
+      "realName": "Peter Parker",
+      "actor": "Tobey Maguire",
+      "description": "Estudiante de Queens mordido por una araña modificada. Años después cruzó el multiverso en No Way Home para ayudar a otros Spider-Man.",
+      "powers": [
+        "Sentido arácnido",
+        "Telarañas orgánicas",
+        "Trepar muros",
+        "Superfuerza"
+      ],
+      "movies": [
+        "Spider-Man (2002)",
+        "Spider-Man 2 (2004)",
+        "Spider-Man 3 (2007)",
+        "Spider-Man: No Way Home (2021)"
+      ]
+    },
+    {
+      "id": "18",
+      "teamId": "4",
+      "name": "Mary Jane",
+      "image": "/personajes/18.webp",
+      "realName": "Mary Jane Watson",
+      "actor": "Kirsten Dunst",
+      "description": "Vecina y gran amor de Peter Parker, aspirante a actriz que siempre termina en medio del peligro.",
+      "powers": [
+        "Valentía",
+        "Actuación"
+      ],
+      "movies": [
+        "Spider-Man (2002)",
+        "Spider-Man 2 (2004)",
+        "Spider-Man 3 (2007)"
+      ]
+    },
+    {
+      "id": "19",
+      "teamId": "4",
+      "name": "Duende Verde",
+      "image": "/personajes/19.webp",
+      "realName": "Norman Osborn",
+      "actor": "Willem Dafoe",
+      "description": "Empresario de Oscorp que se volvió loco tras probar un suero de rendimiento. El primer gran enemigo de Spider-Man.",
+      "powers": [
+        "Planeador",
+        "Bombas calabaza",
+        "Superfuerza",
+        "Doble personalidad"
+      ],
+      "movies": [
+        "Spider-Man (2002)",
+        "Spider-Man: No Way Home (2021)"
+      ]
+    },
+    {
+      "id": "20",
+      "teamId": "4",
+      "name": "Doctor Octopus",
+      "image": "/personajes/20.webp",
+      "realName": "Otto Octavius",
+      "actor": "Alfred Molina",
+      "description": "Científico brillante que quedó fusionado con sus brazos mecánicos después de un experimento fallido.",
+      "powers": [
+        "Brazos mecánicos",
+        "Intelecto de genio",
+        "Trepar muros"
+      ],
+      "movies": [
+        "Spider-Man 2 (2004)",
+        "Spider-Man: No Way Home (2021)"
+      ]
+    },
+    {
+      "id": "21",
+      "teamId": "4",
+      "name": "Harry Osborn",
+      "image": "/personajes/21.webp",
+      "realName": "Harry Osborn",
+      "actor": "James Franco",
+      "description": "Mejor amigo de Peter Parker e hijo de Norman Osborn, que heredó el legado del Duende.",
+      "powers": [
+        "Planeador",
+        "Suero del Duende",
+        "Combate"
+      ],
+      "movies": [
+        "Spider-Man (2002)",
+        "Spider-Man 2 (2004)",
+        "Spider-Man 3 (2007)"
+      ]
+    },
+    {
+      "id": "22",
+      "teamId": "1",
+      "name": "Bruja Escarlata",
+      "image": "/personajes/22.webp",
+      "realName": "Wanda Maximoff",
+      "actor": "Elizabeth Olsen",
+      "description": "Una de las hechiceras más poderosas del universo, capaz de reescribir la realidad con la magia del Caos.",
+      "powers": [
+        "Magia del Caos",
+        "Telequinesis",
+        "Alterar la realidad"
+      ],
+      "movies": [
+        "Avengers: Era de Ultrón (2015)",
+        "Avengers: Endgame (2019)",
+        "WandaVision (2021, serie)",
+        "Doctor Strange en el multiverso de la locura (2022)"
+      ]
+    },
+    {
+      "id": "23",
+      "teamId": "1",
+      "name": "Visión",
+      "image": "/personajes/23.webp",
+      "realName": "Visión",
+      "actor": "Paul Bettany",
+      "description": "Androide creado con la Gema de la Mente. Murió a manos de Thanos y regresó como Visión Blanca.",
+      "powers": [
+        "Gema de la Mente",
+        "Vuelo",
+        "Atravesar objetos",
+        "Rayo solar"
+      ],
+      "movies": [
+        "Avengers: Era de Ultrón (2015)",
+        "Avengers: Infinity War (2018)",
+        "WandaVision (2021, serie)"
+      ]
+    },
+    {
+      "id": "24",
+      "teamId": "1",
+      "name": "Pantera Negra",
+      "image": "/personajes/24.webp",
+      "realName": "T'Challa",
+      "actor": "Chadwick Boseman",
+      "description": "Rey de Wakanda que abrió su nación al mundo. Su legado continuó con su hermana Shuri.",
+      "powers": [
+        "Traje de vibranium",
+        "Hierba corazón",
+        "Combate",
+        "Liderazgo"
+      ],
+      "movies": [
+        "Capitán América: Civil War (2016)",
+        "Pantera Negra (2018)",
+        "Avengers: Endgame (2019)"
+      ]
+    },
+    {
+      "id": "25",
+      "teamId": "1",
+      "name": "Doctor Strange",
+      "image": "/personajes/25.webp",
+      "realName": "Stephen Strange",
+      "actor": "Benedict Cumberbatch",
+      "description": "Neurocirujano convertido en Hechicero Supremo, protector de la Tierra contra amenazas místicas y del multiverso.",
+      "powers": [
+        "Magia",
+        "Portales",
+        "Capa de levitación",
+        "Viaje astral"
+      ],
+      "movies": [
+        "Doctor Strange (2016)",
+        "Avengers: Endgame (2019)",
+        "Spider-Man: No Way Home (2021)",
+        "Doctor Strange en el multiverso de la locura (2022)"
+      ]
+    },
+    {
+      "id": "26",
+      "teamId": "1",
+      "name": "Spider-Man (MCU)",
+      "image": "/personajes/26.webp",
+      "realName": "Peter Parker",
+      "actor": "Tom Holland",
+      "description": "El Spider-Man del UCM. Tras No Way Home, el mundo olvidó quién es Peter Parker y empezó de cero.",
+      "powers": [
+        "Sentido arácnido",
+        "Lanzarredes",
+        "Trepar muros",
+        "Superfuerza"
+      ],
+      "movies": [
+        "Spider-Man: De regreso a casa (2017)",
+        "Spider-Man: Lejos de casa (2019)",
+        "Spider-Man: No Way Home (2021)",
+        "Spider-Man: Brand New Day (2026)"
+      ]
+    },
+    {
+      "id": "27",
+      "teamId": "1",
+      "name": "Capitana Marvel",
+      "image": "/personajes/27.webp",
+      "realName": "Carol Danvers",
+      "actor": "Brie Larson",
+      "description": "Piloto de la Fuerza Aérea que absorbió la energía del Tesseracto. Una de las heroínas más poderosas del universo.",
+      "powers": [
+        "Energía cósmica",
+        "Vuelo",
+        "Superfuerza",
+        "Absorber energía"
+      ],
+      "movies": [
+        "Capitana Marvel (2019)",
+        "Avengers: Endgame (2019)",
+        "The Marvels (2023)"
+      ]
+    },
+    {
+      "id": "28",
+      "teamId": "1",
+      "name": "Ant-Man",
+      "image": "/personajes/28.webp",
+      "realName": "Scott Lang",
+      "actor": "Paul Rudd",
+      "description": "Exladrón que usa el traje de Hank Pym para encogerse o crecer. Descubrió el truco del Reino Cuántico que hizo posible el viaje en el tiempo.",
+      "powers": [
+        "Encogerse",
+        "Crecer",
+        "Controlar hormigas",
+        "Reino Cuántico"
+      ],
+      "movies": [
+        "Ant-Man (2015)",
+        "Avengers: Endgame (2019)",
+        "Ant-Man y la Avispa: Quantumanía (2023)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "29",
+      "teamId": "1",
+      "name": "Capitán América (Sam Wilson)",
+      "image": "/personajes/29.webp",
+      "realName": "Sam Wilson",
+      "actor": "Anthony Mackie",
+      "description": "Antes Falcon, ahora el nuevo Capitán América. Recibió el escudo de Steve Rogers y lidera la nueva etapa de los Vengadores.",
+      "powers": [
+        "Alas de vibranium",
+        "Escudo",
+        "Vuelo",
+        "Liderazgo"
+      ],
+      "movies": [
+        "Capitán América: El soldado del invierno (2014)",
+        "Falcon y el Soldado del Invierno (2021, serie)",
+        "Capitán América: Un nuevo mundo (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "30",
+      "teamId": "1",
+      "name": "Máquina de Guerra",
+      "image": "/personajes/30.webp",
+      "realName": "James Rhodes",
+      "actor": "Don Cheadle",
+      "description": "Militar y mejor amigo de Tony Stark, piloto de la armadura de combate más pesada.",
+      "powers": [
+        "Armadura de combate",
+        "Armas pesadas",
+        "Vuelo"
+      ],
+      "movies": [
+        "Iron Man 2 (2010)",
+        "Avengers: Endgame (2019)",
+        "Capitán América: Un nuevo mundo (2025)"
+      ]
+    },
+    {
+      "id": "31",
+      "teamId": "5",
+      "name": "Yelena Belova",
+      "image": "/personajes/31.webp",
+      "realName": "Yelena Belova",
+      "actor": "Florence Pugh",
+      "description": "Hermana de Natasha Romanoff, entrenada en la Habitación Roja. Líder de los Thunderbolts.",
+      "powers": [
+        "Combate experto",
+        "Espionaje",
+        "Armas"
+      ],
+      "movies": [
+        "Black Widow (2021)",
+        "Hawkeye (2021, serie)",
+        "Thunderbolts* (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "32",
+      "teamId": "5",
+      "name": "Bucky Barnes",
+      "image": "/personajes/32.webp",
+      "realName": "James Buchanan Barnes",
+      "actor": "Sebastian Stan",
+      "description": "Antes el Soldado del Invierno, ahora congresista y miembro de los Thunderbolts.",
+      "powers": [
+        "Brazo de vibranium",
+        "Suero del súper soldado",
+        "Combate"
+      ],
+      "movies": [
+        "Capitán América: El soldado del invierno (2014)",
+        "Avengers: Endgame (2019)",
+        "Thunderbolts* (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "33",
+      "teamId": "5",
+      "name": "Guardián Rojo",
+      "image": "/personajes/33.webp",
+      "realName": "Alexei Shostakov",
+      "actor": "David Harbour",
+      "description": "El súper soldado soviético, figura paterna de Yelena y Natasha.",
+      "powers": [
+        "Superfuerza",
+        "Escudo",
+        "Resistencia"
+      ],
+      "movies": [
+        "Black Widow (2021)",
+        "Thunderbolts* (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "34",
+      "teamId": "5",
+      "name": "U.S. Agent",
+      "image": "/personajes/34.webp",
+      "realName": "John Walker",
+      "actor": "Wyatt Russell",
+      "description": "Exsoldado que fue Capitán América por poco tiempo. Ahora trabaja con los Thunderbolts.",
+      "powers": [
+        "Suero del súper soldado",
+        "Escudo",
+        "Combate"
+      ],
+      "movies": [
+        "Falcon y el Soldado del Invierno (2021, serie)",
+        "Thunderbolts* (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "35",
+      "teamId": "5",
+      "name": "Fantasma",
+      "image": "/personajes/35.webp",
+      "realName": "Ava Starr",
+      "actor": "Hannah John-Kamen",
+      "description": "Agente que puede atravesar objetos gracias a una inestabilidad cuántica.",
+      "powers": [
+        "Fase cuántica",
+        "Invisibilidad",
+        "Combate"
+      ],
+      "movies": [
+        "Ant-Man y la Avispa (2018)",
+        "Thunderbolts* (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "36",
+      "teamId": "5",
+      "name": "Bob / Sentry",
+      "image": "/personajes/36.webp",
+      "realName": "Robert Reynolds",
+      "actor": "Lewis Pullman",
+      "description": "Sujeto de un experimento que lo volvió tan poderoso como peligroso: Sentry y su lado oscuro, Vacío.",
+      "powers": [
+        "Poder casi ilimitado",
+        "Vuelo",
+        "Superfuerza",
+        "Vacío"
+      ],
+      "movies": [
+        "Thunderbolts* (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "37",
+      "teamId": "6",
+      "name": "Mr. Fantástico",
+      "image": "/personajes/37.webp",
+      "realName": "Reed Richards",
+      "actor": "Pedro Pascal",
+      "description": "El hombre más inteligente de su mundo y líder de los 4 Fantásticos. Puede estirar su cuerpo como goma.",
+      "powers": [
+        "Elasticidad",
+        "Intelecto de genio",
+        "Liderazgo"
+      ],
+      "movies": [
+        "Los 4 Fantásticos: Primeros pasos (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "38",
+      "teamId": "6",
+      "name": "Mujer Invisible",
+      "image": "/personajes/38.webp",
+      "realName": "Sue Storm",
+      "actor": "Vanessa Kirby",
+      "description": "Puede volverse invisible y crear campos de fuerza. El corazón del equipo.",
+      "powers": [
+        "Invisibilidad",
+        "Campos de fuerza"
+      ],
+      "movies": [
+        "Los 4 Fantásticos: Primeros pasos (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "39",
+      "teamId": "6",
+      "name": "Antorcha Humana",
+      "image": "/personajes/39.webp",
+      "realName": "Johnny Storm",
+      "actor": "Joseph Quinn",
+      "description": "Hermano de Sue. Puede envolverse en llamas y volar. ¡Llamas a mí!",
+      "powers": [
+        "Control del fuego",
+        "Vuelo",
+        "Supernova"
+      ],
+      "movies": [
+        "Los 4 Fantásticos: Primeros pasos (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "40",
+      "teamId": "6",
+      "name": "La Cosa",
+      "image": "/personajes/40.webp",
+      "realName": "Ben Grimm",
+      "actor": "Ebon Moss-Bachrach",
+      "description": "Piloto convertido en un gigante de roca. ¡Es hora de golpear!",
+      "powers": [
+        "Superfuerza",
+        "Piel de roca",
+        "Resistencia"
+      ],
+      "movies": [
+        "Los 4 Fantásticos: Primeros pasos (2025)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "41",
+      "teamId": "2",
+      "name": "Cíclope",
+      "image": "/personajes/41.webp",
+      "realName": "Scott Summers",
+      "actor": "James Marsden",
+      "description": "Líder de campo de los X-Men. Dispara rayos ópticos que solo controla con su visor de cuarzo rubí.",
+      "powers": [
+        "Rayos ópticos",
+        "Estrategia",
+        "Liderazgo"
+      ],
+      "movies": [
+        "X-Men (2000)",
+        "X2 (2003)",
+        "X-Men: La batalla final (2006)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "42",
+      "teamId": "2",
+      "name": "Mística",
+      "image": "/personajes/42.webp",
+      "realName": "Raven Darkhölme",
+      "actor": "Rebecca Romijn",
+      "description": "Mutante que puede cambiar de forma y copiar a cualquier persona. Mano derecha de Magneto.",
+      "powers": [
+        "Cambiar de forma",
+        "Agilidad",
+        "Combate"
+      ],
+      "movies": [
+        "X-Men (2000)",
+        "X2 (2003)",
+        "X-Men: La batalla final (2006)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "43",
+      "teamId": "2",
+      "name": "Rondador Nocturno",
+      "image": "/personajes/43.webp",
+      "realName": "Kurt Wagner",
+      "actor": "Alan Cumming",
+      "description": "Mutante de piel azul que se teletransporta dejando una nube de humo.",
+      "powers": [
+        "Teletransportación",
+        "Agilidad",
+        "Cola prensil"
+      ],
+      "movies": [
+        "X2 (2003)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "44",
+      "teamId": "2",
+      "name": "Bestia",
+      "image": "/personajes/44.webp",
+      "realName": "Hank McCoy",
+      "actor": "Kelsey Grammer",
+      "description": "Científico brillante con fuerza y agilidad animal. Su versión clásica apareció en The Marvels.",
+      "powers": [
+        "Superfuerza",
+        "Agilidad",
+        "Intelecto de genio"
+      ],
+      "movies": [
+        "X-Men: La batalla final (2006)",
+        "The Marvels (2023)",
+        "Avengers: Doomsday (2026)"
+      ]
+    },
+    {
+      "id": "45",
+      "teamId": "2",
+      "name": "Gambito",
+      "image": "/personajes/45.webp",
+      "realName": "Remy LeBeau",
+      "actor": "Channing Tatum",
+      "description": "Ladrón de Nueva Orleans que carga cartas de energía explosiva. Debutó en el Vacío en Deadpool & Wolverine.",
+      "powers": [
+        "Energía cinética",
+        "Cartas explosivas",
+        "Bastón"
+      ],
+      "movies": [
+        "Deadpool & Wolverine (2024)",
+        "Avengers: Doomsday (2026)"
+      ]
+    }
+  ],
+  "doomsday": [
+    {
+      "id": "1",
+      "order": 1,
+      "year": "2019",
+      "title": "Avengers: Endgame",
+      "description": "Termina la Saga del Infinito. Tony Stark se sacrifica y Steve Rogers le deja el escudo a Sam Wilson."
+    },
+    {
+      "id": "2",
+      "order": 2,
+      "year": "2021",
+      "title": "Loki (serie)",
+      "description": "Sylvie mata a El que Permanece y el multiverso se rompe en infinitas ramas."
+    },
+    {
+      "id": "3",
+      "order": 3,
+      "year": "2021",
+      "title": "Spider-Man: No Way Home",
+      "description": "El hechizo de Strange abre el multiverso: Tobey Maguire y Andrew Garfield vuelven como Spider-Man."
+    },
+    {
+      "id": "4",
+      "order": 4,
+      "year": "2022",
+      "title": "Doctor Strange en el multiverso de la locura",
+      "description": "Aparecen las incursiones: dos universos chocan y uno de ellos desaparece."
+    },
+    {
+      "id": "5",
+      "order": 5,
+      "year": "2024",
+      "title": "Deadpool & Wolverine",
+      "description": "El Vacío y los héroes de Fox. Gambito debuta y el multiverso se tambalea."
+    },
+    {
+      "id": "6",
+      "order": 6,
+      "year": "2025",
+      "title": "Capitán América: Un nuevo mundo",
+      "description": "Sam Wilson asume como Capitán América y empieza a reunir a un nuevo equipo de Vengadores."
+    },
+    {
+      "id": "7",
+      "order": 7,
+      "year": "2025",
+      "title": "Thunderbolts*",
+      "description": "Yelena, Bucky y compañía salvan Nueva York y el mundo los presenta como los Nuevos Vengadores."
+    },
+    {
+      "id": "8",
+      "order": 8,
+      "year": "2025",
+      "title": "Los 4 Fantásticos: Primeros pasos",
+      "description": "La Primera Familia de la Tierra-828. Su escena final adelanta la llegada de Doctor Doom."
+    },
+    {
+      "id": "9",
+      "order": 9,
+      "year": "2026",
+      "title": "Spider-Man: Brand New Day",
+      "description": "Peter Parker empieza de cero, sin que nadie recuerde quién es."
+    },
+    {
+      "id": "10",
+      "order": 10,
+      "year": "18 dic 2026",
+      "title": "Avengers: Doomsday",
+      "description": "Robert Downey Jr. vuelve como Doctor Doom. Vengadores, Thunderbolts, 4 Fantásticos y X-Men se unen contra él.",
+      "highlight": true
+    },
+    {
+      "id": "11",
+      "order": 11,
+      "year": "17 dic 2027",
+      "title": "Avengers: Secret Wars",
+      "description": "El final de la Saga del Multiverso."
+    }
+  ]
+}
